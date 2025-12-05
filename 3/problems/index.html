@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zero Hunger - Problems</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo">Sustainable Food for Every Life</div>
+      <nav>
+        <a href="/homepage/index.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="problems.html" class="active">Problems</a>
+        <a href="#">Objectives</a>
+        <a href="#">Program</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background: url('hunger.jpg') center/cover no-repeat; height: 50vh; position: relative;">
+    <div class="hero-overlay" style="background: rgba(0,0,0,0.4); height: 100%; display:flex; justify-content:center; align-items:center;">
+      <h1 style="color: #fff; font-size: 3rem; text-align:center; text-shadow: 1px 1px 5px rgba(0,0,0,0.7);">
+        Problems in Achieving Zero Hunger
+      </h1>
+    </div>
+  </section>
+
+  <!-- PROBLEMS CONTENT -->
+  <section class="problems-section">
+    <div class="container my-5">
+      <h2 class="section-title text-center">Key Challenges</h2>
+      
+      <div class="row g-4 mt-4">
+        <!-- Problem 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-exclamation-triangle problem-icon"></i>
+            <h3>Food Insecurity</h3>
+            <p>Millions of people do not have regular access to sufficient and nutritious food, especially in low-income regions.</p>
+          </div>
+        </div>
+
+        <!-- Problem 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-bug problem-icon"></i>
+            <h3>Malnutrition</h3>
+            <p>Undernutrition and hidden hunger lead to stunted growth, weakened immunity, and cognitive impairments in children.</p>
+          </div>
+        </div>
+
+        <!-- Problem 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-recycle problem-icon"></i>
+            <h3>Food Waste</h3>
+            <p>Over 30% of food produced is wasted, reducing available resources and increasing environmental impact.</p>
+          </div>
+        </div>
+
+        <!-- Problem 4 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-seedling problem-icon"></i>
+            <h3>Unsustainable Farming</h3>
+            <p>Soil degradation, water scarcity, and biodiversity loss threaten long-term agricultural productivity.</p>
+          </div>
+        </div>
+
+        <!-- Problem 5 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-globe problem-icon"></i>
+            <h3>Climate Change</h3>
+            <p>Extreme weather, droughts, and floods disrupt crop yields and food supply chains worldwide.</p>
+          </div>
+        </div>
+
+        <!-- Problem 6 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="problem-card">
+            <i class="fas fa-hand-holding-water problem-icon"></i>
+            <h3>Water Scarcity</h3>
+            <p>Access to clean water for irrigation and human consumption is limited in many agricultural regions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- STATISTICS COUNTER -->
+<section class="stats-section">
+  <div class="container text-center">
+    <h2 class="section-title">Global Hunger Statistics</h2>
+    <div class="row g-4 mt-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="828000000">0</h3>
+          <p>People suffering from hunger worldwide</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="149000000">0</h3>
+          <p>Children under 5 affected by stunting</p>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="931000000">0</h3>
+          <p>Food wasted globally each year (tons)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROBLEMS SECTION -->
+<section class="card-section-border" id="problems">
+  <div class="border-title">CHALLENGES TO ZERO HUNGER</div>
+  <div class="card-section-inner">
+    <div class="row g-4">
+      <!-- Problem 1 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Food Insecurity</h2>
+            <p>
+              Millions of people worldwide do not have reliable access to sufficient, safe, and nutritious food. This leads to hunger, malnutrition, and stunted growth in children.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 2 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Malnutrition</h2>
+            <p>
+              Undernutrition and micronutrient deficiencies affect physical and cognitive development, weaken immune systems, and limit economic opportunities.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 3 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Food Waste</h2>
+            <p>
+              Over 30% of food produced globally is wasted, reducing availability and increasing environmental impact. Reducing food loss can help feed more people.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 4 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Climate Change & Extreme Weather</h2>
+            <p>
+              Droughts, floods, and unpredictable weather reduce crop yields, threaten food security, and make sustainable agriculture more challenging.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 5 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Economic Inequality</h2>
+            <p>
+              Many families cannot afford nutritious food even if it is available. Poverty and economic barriers limit access to a healthy diet.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 6 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Supply Chain Issues</h2>
+            <p>
+              Poor storage, transportation, and infrastructure lead to significant food loss before it reaches consumers, reducing overall availability.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 7 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Population Growth & Urbanization</h2>
+            <p>
+              Increasing populations and urban expansion put pressure on food systems, requiring more sustainable practices to meet growing demand.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem 8 -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100">
+          <div class="card-body carousel-scroll">
+            <h2 class="card-title">Lack of Education & Awareness</h2>
+            <p>
+              Communities may lack knowledge about nutrition, food preservation, and sustainable farming, which hinders effective food security strategies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- DEVELOPMENT MAP SECTION -->
+<section class="card-section-border" id="devmap">
+  <div class="border-title">DEVELOPMENT MAP</div>
+  <div class="card-section-inner">
+    <div class="row g-4 text-center">
+      <!-- Step 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 devmap-card">
+          <div class="card-body">
+            <h3 class="card-title">Identify Needs</h3>
+            <p>Analyze food insecurity areas, vulnerable populations, and nutrition gaps.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 devmap-card">
+          <div class="card-body">
+            <h3 class="card-title">Plan Sustainable Agriculture</h3>
+            <p>Support small-scale farmers, organic farming, and climate-resilient practices.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 devmap-card">
+          <div class="card-body">
+            <h3 class="card-title">Reduce Food Waste</h3>
+            <p>Implement better storage, distribution, and public awareness programs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 devmap-card">
+          <div class="card-body">
+            <h3 class="card-title">Ensure Food Access</h3>
+            <p>Provide year-round access to nutritious food for all, especially children and vulnerable groups.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERACTIVE HUNGER MAP -->
+<section class="card-section-border" id="map">
+  <div class="border-title">GLOBAL HUNGER MAP</div>
+  <div class="card-section-inner">
+    <div id="hungerMap" style="height: 500px; width: 100%; border-radius: 20px;"></div>
+  </div>
+</section>
+
+<!-- HEATMAP -->
+<section class="card-section-border" id="heatmap">
+  <div class="border-title">GLOBAL HUNGER HEATMAP</div>
+  <div class="card-section-inner">
+    <div id="hungerHeatmap" style="height: 500px; width: 100%; border-radius: 20px;"></div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="text-center p-4" style="background:#0b3d2e; color:#c8f7dc;">
+    <p>&copy; 2025 Zero Hunger Initiative | Designed to support SDG Goal 2</p>
+  </footer>
+
+  <!-- JS for Maps -->
+  <script>
+    // MARKER MAP
+    const map = L.map('hungerMap').setView([20, 0], 2);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+    const hungerRegions = [
+      { coords: [6.5244, 3.3792], name: "Nigeria", severity: "High", affected: "30M people" },
+      { coords: [15.8700, 100.9925], name: "Thailand", severity: "Medium", affected: "2M people" },
+      { coords: [9.0820, 8.6753], name: "West Africa", severity: "High", affected: "20M people" },
+      { coords: [-1.2921, 36.8219], name: "Kenya", severity: "Medium", affected: "5M people" },
+      { coords: [20.5937, 78.9629], name: "India", severity: "High", affected: "200M people" }
+    ];
+    function getColor(severity) { switch(severity){ case "High": return "red"; case "Medium": return "orange"; case "Low": return "green"; default: return "blue"; } }
+    hungerRegions.forEach(region => { L.circleMarker(region.coords, { radius: 10, fillColor: getColor(region.severity), color: "#000", weight: 1, opacity: 1, fillOpacity: 0.8 }).addTo(map).bindPopup(`<b>${region.name}</b><br>Severity: ${region.severity}<br>Affected: ${region.affected}`); });
+
+    // HEATMAP
+    const heatMap = L.map('hungerHeatmap').setView([20, 0], 2);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(heatMap);
+    const heatData = [
+      [6.5244, 3.3792, 0.9], [9.0820, 8.6753, 0.85], [-1.2921, 36.8219, 0.7],
+      [20.5937, 78.9629, 1], [14.4974, -14.4524, 0.6], [-15.7942, -47.8822, 0.4],
+      [15.8700, 100.9925, 0.5], [8.4606, 124.6319, 0.7], [-18.7669, 46.8691, 0.5], [0.3476, 32.5825, 0.65]
+    ];
+    L.heatLayer(heatData, { radius: 25, blur: 15, gradient: {0.2:'green',0.5:'orange',0.8:'red',1.0:'darkred'}, maxZoom:6 }).addTo(heatMap);
+  </script>
+
+
+</body>
+</html>
