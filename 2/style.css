@@ -1,0 +1,413 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --goal2: #dda63a;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  scroll-behavior: smooth;
+  font-family: 'Arial', sans-serif;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =======================
+   HEADER / NAVBAR
+   ======================= */
+header {
+  position: absolute; /* overlay carousel */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.2); /* light frosted glass effect */
+  backdrop-filter: blur(10px); /* blur behind navbar */
+  padding: 20px 0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+header.scrolled {
+  background: rgba(0, 0, 0, 0.7); /* darker on scroll */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Logo */
+.logo {
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+  transition: color 0.3s, transform 0.2s;
+}
+
+.logo:hover {
+  color: var(--goal2);
+  transform: scale(1.05);
+}
+
+/* Nav links */
+nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 12px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--goal2);
+  transform: scale(1.1);
+}
+
+/* Search bar */
+.search-bar input {
+  width: 250px;
+  max-width: 100%;
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.9);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  outline: none;
+  box-shadow: 0 2px 10px rgba(221,166,58,0.6);
+}
+
+/* =======================
+   HERO CAROUSEL
+   ======================= */
+.carousel-inner img {
+  height: 70vh;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 20%;
+  text-align: center;
+  color: #fff;
+  background: rgba(0,0,0,0.35);
+  padding: 20px 30px;
+  border-radius: 12px;
+  max-width: 80%;
+  margin: 0 auto;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+  opacity: 0;
+  transform: translateY(30px); /* start slightly below */
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.carousel-caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.carousel-caption h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.carousel-caption p {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.carousel-caption .btn {
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carousel-caption .btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Active slide caption animation */
+.carousel-item.active .carousel-caption {
+  opacity: 1;
+  transform: translateY(0); /* move into place */
+}
+.carousel-item.active .carousel-caption h1 {
+  transition-delay: 0.2s;
+}
+
+.carousel-item.active .carousel-caption h2 {
+  transition-delay: 0.4s;
+}
+
+.carousel-item.active .carousel-caption p {
+  transition-delay: 0.6s;
+}
+
+.carousel-item.active .carousel-caption .btn {
+  transition-delay: 0.8s;
+}
+
+/* =======================
+   INTRODUCTION SECTION
+   ======================= */
+.introduction {
+  padding: 80px 20px;
+  background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+  background-repeat: repeat;
+  background-size: auto;
+  background-color: #fff8f0; /* fallback color */
+}
+
+.introduction h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--goal2);
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+.introduction p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+  max-width: 900px;
+  margin: 0 auto 25px auto;
+}
+
+.introduction ul {
+  list-style: none; /* remove default bullets */
+  max-width: 900px;
+  margin: 0 auto 25px auto;
+  padding-left: 20px;
+}
+
+.introduction ul li {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #444;
+  position: relative;
+  padding-left: 15px;
+}
+
+.introduction ul li::before {
+  content: "•";
+  color: var(--goal2);
+  position: absolute;
+  left: 0;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+/* =======================
+   TARGETS SECTION
+   ======================= */
+.targets {
+ padding: 80px 20px;
+  background: linear-gradient(135deg, #fff8f0, #fff2e6); /* soft warm gradient */
+  position: relative;
+}
+.targets::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+  opacity: 0.05; /* very subtle */
+  pointer-events: none; /* allows clicks through overlay */
+}
+.targets h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: var(--goal2);
+}
+
+.targets-grid {
+    position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  align-items: stretch;
+  z-index: 1;
+}
+
+.target-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.target-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.target-card .icon-circle {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px auto;
+  border-radius: 50%;
+  background: rgba(221, 166, 58, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.target-card .icon-circle img {
+  width: 50%;
+  height: 50%;
+}
+
+.target-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--goal2);
+}
+
+.target-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* =======================
+   HIGHLIGHTS & FLASH
+   ======================= */
+.highlight {
+  background-color: var(--goal2);
+  color: #000;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+@keyframes flash {
+  0% { background-color: var(--goal2); }
+  50% { background-color: #fff176; }
+  100% { background-color: var(--goal2); }
+}
+
+.flash {
+  animation: flash 1s ease-in-out 1;
+}
+
+/* NO MATCH POPUP */
+.no-match-popup {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  background: #c92a2a;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  display: none;
+  z-index: 9999;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* =======================
+   RESPONSIVE
+   ======================= */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-bar input {
+    width: 90%;
+  }
+
+  .carousel-caption h1 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .carousel-caption {
+    padding: 15px 20px;
+  }
+
+  .targets {
+    padding: 50px 20px;
+  }
+
+  .targets h2 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+
+  .target-card {
+    padding: 20px 15px;
+  }
+
+  .target-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .target-card p {
+    font-size: 0.95rem;
+  }
+
+  .introduction h2 {
+    font-size: 2rem;
+  }
+
+  .introduction p, 
+  .introduction ul li {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  .introduction ul {
+    padding-left: 15px;
+  }
+}
+
